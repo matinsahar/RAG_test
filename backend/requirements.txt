@@ -1,0 +1,36 @@
+# FastAPI and server
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Database
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.25
+pgvector==0.2.4
+
+# LangChain and AI
+langchain==0.1.6
+langchain-openai==0.0.5
+langchain-community==0.0.19
+openai==1.10.0
+
+# Document processing
+pypdf==4.0.1
+unstructured==0.12.4
+pdf2image==1.17.0
+
+# Utilities
+python-dotenv==1.0.1
+pydantic==2.6.0
+pydantic-settings==2.1.0
+
+# CORS and security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Async support
+aiofiles==23.2.1
+httpx==0.26.0
+
+# Logging and monitoring
+loguru==0.7.2
